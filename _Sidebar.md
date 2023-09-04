@@ -1,6 +1,6 @@
 [[Home]]
 
-### 1.6.0-ALPHA
+### Initial API Release
 * [[Setup|Setup]]
 * [[Create Your Extension|Create-Your-Extension]]
 * [[Basic Terms|Basic-Terms]]
