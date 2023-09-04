@@ -2,7 +2,7 @@
 
 ### 1.6.0-ALPHA
 1. Getting Started
-* [[Setup|Getting-Started]]
+* [[Setup|Setup]]
 * [[Create Your Extension|Create-Your-Extension]]
 * [[Basic Terms|Basic-Terms]]
 * [[Basic Extension Methods|Basic-Extension-Methods]]
