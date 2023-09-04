@@ -7,6 +7,7 @@
 * [[Basic Terms|Basic-Terms]]
 * [[Basic Extension Methods|Basic-Extension-Methods]]
 * [[Basic API Methods|Basic-API-Methods]]
+* [[Misc Context Methods|Misc-Context-Methods]]
 5. Misc Context Methods
 * [[Unregister|Unregister]]
 * [[Modify|Modify]]
