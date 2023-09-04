@@ -6,6 +6,7 @@
 * [[Create Your Extension|Create-Your-Extension]]
 * [[Basic Terms|Basic-Terms]]
 * [[Basic Extension Methods|Basic-Extension-Methods]]
+* [[Basic API Methods|Basic-API-Methods]]
 3. Basic API Methods
 * [[Register Extension|Register-Extension]]
 * [[Add Registration Context|Add-Registration-Context]]
