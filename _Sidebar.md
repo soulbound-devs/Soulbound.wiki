@@ -8,9 +8,6 @@
 * [[Basic Extension Methods|Basic-Extension-Methods]]
 * [[Basic API Methods|Basic-API-Methods]]
 * [[Misc Context Methods|Misc-Context-Methods]]
-5. Misc Context Methods
-* [[Unregister|Unregister]]
-* [[Modify|Modify]]
 5. Registration
 * [[Dungeon Levels|Dungeon-Levels]]
 * [[Dungeon File Locations|Dungeon-File-Locations]]
