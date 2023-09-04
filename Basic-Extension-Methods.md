@@ -12,7 +12,11 @@ On register methods are called after registering something but before moving on 
 
 # On Registration Done
 
-On registration done methods are called after all objects of a certain type have been registered but before their registries are made immutable. Here is the recommended location for modifying and removing things. While modifying can be accomplished by modify methods and removing by can register and unregister methods, those may not work correctly depending on the priority of an extension. Here, all objects are already present in the registry and you can therefore safely modify the registries. Adding to registries here should never be done.
+On registration done methods are called after all objects of a certain type have been registered but before their registries are made immutable.
+
+# On Modify
+
+Here is the recommended location for modifying and removing things. While modifying can be accomplished by modify methods and removing by can register and unregister methods, those may not work correctly depending on the priority of an extension. Here, all objects are already present in the registry and you can therefore safely modify the registries. Adding to registries here should never be done.
 
 # On Registered
 
