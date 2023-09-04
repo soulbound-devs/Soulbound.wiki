@@ -1,14 +1,13 @@
 [[Home]]
 
 ### 1.6.0-ALPHA
-1. Getting Started
 * [[Setup|Setup]]
 * [[Create Your Extension|Create-Your-Extension]]
 * [[Basic Terms|Basic-Terms]]
 * [[Basic Extension Methods|Basic-Extension-Methods]]
 * [[Basic API Methods|Basic-API-Methods]]
 * [[Misc Context Methods|Misc-Context-Methods]]
-5. Registration
+* [[Registration|Registration]]
 * [[Dungeon Levels|Dungeon-Levels]]
 * [[Dungeon File Locations|Dungeon-File-Locations]]
 * [[Dungeon Types|Dungeon-Types]]
