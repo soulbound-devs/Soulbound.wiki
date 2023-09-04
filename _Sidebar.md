@@ -6,13 +6,6 @@
 * [[Create Your Extension|Create-Your-Extension]]
 * [[Basic Terms|Basic-Terms]]
 * [[Basic Extension Methods|Basic-Extension-Methods]]
-2. Basic Extension Methods
-* [[Register|Register]]
-* [[Can Register|Can-Register]]
-* [[On Register|On-Register]]
-* [[On Registration Done|On-Registration-Done]]
-* [[On Registered|On-Registered]]
-* [[Get Context Types|Get-Context-Types]]
 3. Basic API Methods
 * [[Register Extension|Register-Extension]]
 * [[Add Registration Context|Add-Registration-Context]]
